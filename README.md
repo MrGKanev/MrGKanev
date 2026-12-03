@@ -17,13 +17,3 @@
 - [Why Rise of Cultures Finally Lost Me](https://gkanev.com/posts/rise-of-cultures-rant/)
 - [What if We Just… Made Billionaires Fix Their Companies to Avoid Taxes?](https://gkanev.com/posts/what-if-we-just-made-billionaires-fix-their-companies-to-avoid-taxes/)
 <!-- BLOG-POST-LIST:END -->
-
-### ⚡ Recent GitHub activity
-
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#260](https://github.com/orbden/operations-engine/pull/260) in [orbden/operations-engine](https://github.com/orbden/operations-engine)
-2. 🗣 Commented on [#260](https://github.com/orbden/operations-engine/pull/260#issuecomment-7320268406) in [orbden/operations-engine](https://github.com/orbden/operations-engine)
-3. 💪 Opened PR [#260](https://github.com/orbden/operations-engine/pull/260) in [orbden/operations-engine](https://github.com/orbden/operations-engine)
-4. 🎉 Merged PR [#156](https://github.com/orbden/translate/pull/156) in [orbden/translate](https://github.com/orbden/translate)
-5. 💪 Opened PR [#156](https://github.com/orbden/translate/pull/156) in [orbden/translate](https://github.com/orbden/translate)
-<!--END_SECTION:activity-->
