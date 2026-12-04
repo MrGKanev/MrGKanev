@@ -17,14 +17,3 @@ jobs:
           feed_list: https://gkanev.com/feed/
           committer_email: 41898282+github-actions[bot]@users.noreply.github.com
           committer_username: GitHub Actions[Bot]
-      
-      # Pull latest changes to ensure the second action sees updates from the first
-      - name: Pull latest changes
-        run: git pull
-      
-      - name: Update with GitHub activity
-        uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: 'Update README with GitHub activity'
